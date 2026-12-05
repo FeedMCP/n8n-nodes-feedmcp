@@ -1,0 +1,27 @@
+{
+  "name": "FeedMCP — Xiaohongshu Keyword Monitor",
+  "nodes": [
+    {
+      "parameters": { "rule": { "interval": [{ "field": "hours", "hoursInterval": 24 }] } },
+      "name": "Daily Schedule",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [240, 300]
+    },
+    {
+      "parameters": {
+        "resource": "xiaohongshu",
+        "operation": "xiaohongshu.notes.search",
+        "paramsJson": "{\"keyword\": \"露营装备\", \"sort\": \"latest\", \"time\": \"day\"}",
+        "options": { "maxPrice": "0.05" }
+      },
+      "name": "FeedMCP Search Xiaohongshu",
+      "type": "n8n-nodes-feedmcp.feedMcp",
+      "typeVersion": 1,
+      "position": [480, 300]
+    }
+  ],
+  "connections": {
+    "Daily Schedule": { "main": [[{ "node": "FeedMCP Search Xiaohongshu", "type": "main", "index": 0 }]] }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "name": "n8n-nodes-feedmcp",
+  "version": "0.1.0",
+  "description": "n8n community node for FeedMCP: read-only public social media, creator marketing, ad library, and search trend data across 21 global and Chinese platforms (193 endpoints). Pay per call from $0.0003; failed calls are free.",
+  "license": "MIT",
+  "homepage": "https://feedmcp.com/?utm_source=n8n",
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "feedmcp",
+    "xiaohongshu",
+    "rednote",
+    "douyin",
+    "wechat",
+    "weibo",
+    "bilibili",
+    "zhihu",
+    "tiktok",
+    "youtube",
+    "instagram",
+    "twitter",
+    "social-media-api"
+  ],
+  "author": {
+    "name": "FeedMCP",
+    "email": "support@feedmcp.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FeedMCP/n8n-nodes-feedmcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/FeedMCP/n8n-nodes-feedmcp/issues"
+  },
+  "main": "index.js",
+  "files": [
+    "dist",
+    "icons",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "dist/credentials/FeedMcpApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/FeedMcp/FeedMcp.node.js"
+    ]
+  },
+  "scripts": {
+    "build": "tsc && cp nodes/FeedMcp/feedmcp.svg dist/nodes/FeedMcp/feedmcp.svg && cp nodes/FeedMcp/FeedMcp.node.json dist/nodes/FeedMcp/FeedMcp.node.json",
+    "prepublishOnly": "npm run build",
+    "test": "node --test test/*.test.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "n8n-workflow": "^1.82.0",
+    "typescript": "^5.7.0"
+  }
+}

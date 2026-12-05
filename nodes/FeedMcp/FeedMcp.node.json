@@ -1,0 +1,18 @@
+{
+  "node": "n8n-nodes-feedmcp.feedMcp",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": ["Marketing & Content", "Data & Storage", "AI"],
+  "resources": {
+    "credentialDocumentation": [
+      {
+        "url": "https://feedmcp.com/console/keys/?utm_source=n8n"
+      }
+    ],
+    "primaryDocumentation": [
+      {
+        "url": "https://feedmcp.com/docs/?utm_source=n8n"
+      }
+    ]
+  }
+}
