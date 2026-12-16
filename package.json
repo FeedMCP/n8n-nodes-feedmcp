@@ -1,7 +1,7 @@
 {
   "name": "n8n-nodes-feedmcp",
-  "version": "0.1.1",
-  "description": "n8n community node for FeedMCP: read-only public social media, creator marketing, ad library, and search trend data across 21 global and Chinese platforms (193 endpoints). Pay per call from $0.0003; failed calls are free.",
+  "version": "0.1.2",
+  "description": "n8n community node for FeedMCP — live read-only social media, creator & ad library data across 21 platforms (193 endpoints). Failed calls free.",
   "license": "MIT",
   "homepage": "https://feedmcp.com/?utm_source=n8n",
   "keywords": [
